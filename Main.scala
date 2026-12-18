@@ -261,7 +261,6 @@ def record(text: String, before: String, after: String, code: Int, out: String, 
   val t = Generator.nowString()
   recordWithTimes(text, before, after, code, out, err, duration, t, t)
 
-// Ничего не меняется «на месте»: на каждом уровне создаётся НОВЫЙ объект:
 def recordWithTimes(text: String, before: String, after: String, code: Int, out: String, err: String, duration: Long, start: String, end: String): Unit =
   session match
     case Some(_) =>
