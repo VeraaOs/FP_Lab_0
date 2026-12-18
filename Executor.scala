@@ -2,7 +2,6 @@ import java.io.File
 import scala.sys.process.*
 
 object Executor:
-  // Process(…) — описание внешнего процесса:
   def runCommand(cmd: String, dir: String): (Int, String, String, Long) =
     val stdout = new StringBuilder // накопитель для обычного вывода команды
     val stderr = new StringBuilder // накопитель для сообщений об ошибках
